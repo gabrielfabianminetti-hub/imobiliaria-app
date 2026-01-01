@@ -1,0 +1,9 @@
+{
+  "name": "InmoMagic AI",
+  "description": "Herramienta de aceleración inmobiliaria que transforma fotos y notas en copys de alta conversión y resuelve objeciones de clientes usando IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
